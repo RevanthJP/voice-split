@@ -50,3 +50,7 @@ echo "GROQ_API_KEY=your-key" > .env
 ## Privacy
 
 Speech and text are sent to Groq to be read. This app doesn't store them. The group's names and expenses stay in your browser.
+
+## Product docs
+
+- [User stories and acceptance criteria](docs/kitty-user-stories.md)
